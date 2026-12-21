@@ -1,0 +1,30 @@
+# Build outputs & published binaries
+bin/
+obj/
+dist/
+*.exe
+*.dll
+*.pdb
+
+# Local planning notes (not needed to run/build)
+NoPeeking-brief.md
+
+# Visual Studio / Rider / VS Code user files
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Test & coverage results
+TestResults/
+coverage*.xml
+coverage*.json
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
